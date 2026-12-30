@@ -12,6 +12,12 @@ function Skills() {
     "Elementor",
     "Git",
     "GitHub",
+    "React",
+    "Node.js",
+    "Express.js",
+    "GitHub Pages",
+    "Vercel",
+    "Render",
   ];
 
   return (

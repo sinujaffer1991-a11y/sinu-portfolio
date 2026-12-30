@@ -22,6 +22,23 @@ function Hero() {
   Download Resume
 </a>
       </div>
+      <p className="hero-links">
+  <a
+    href="https://github.com/sinujaffer1991-a11y"
+    target="_blank"
+    rel="noreferrer"
+  >
+    GitHub
+  </a>
+  {" | "}
+  <a
+    href="https://www.linkedin.com/in/sinu-jaffer-534869456"
+    target="_blank"
+    rel="noreferrer"
+  >
+    LinkedIn
+  </a>
+</p>
     </section>
   );
 }
